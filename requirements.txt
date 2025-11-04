@@ -1,0 +1,20 @@
+# --- Backend ---
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+pydantic
+python-dotenv
+python-multipart
+sentence-transformers
+faiss-cpu
+requests
+gTTS
+twilio
+
+# --- ML / Data scripts ---
+requests
+beautifulsoup4
+lxml
+tqdm
+PyPDF2
